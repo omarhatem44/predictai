@@ -1,0 +1,4 @@
+pandas==3.0.5
+scikit-learn==1.9.1
+# jupyterlab does not change any result, so it is not pinned
+jupyterlab
